@@ -191,12 +191,10 @@ pub fn parse(output: &str, now: f64) -> Result<(Vec<QuotaBucket>, Option<String>
         });
     let mut buckets = Vec::new();
     if let Some((used, total, percent)) = parse_usage(&text) {
-        let pct = percent.unwrap_or_else(|| {
-            if total > 0.0 {
-                used / total * 100.0
-            } else {
-                0.0
-            }
+        let pct = percent.unwrap_or(if total > 0.0 {
+            used / total * 100.0
+        } else {
+            0.0
         });
         buckets.push(QuotaBucket::new(
             "kiro.credits",

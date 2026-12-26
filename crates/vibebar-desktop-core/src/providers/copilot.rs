@@ -143,7 +143,7 @@ fn snapshot_from_value(value: &Value) -> Option<QuotaSnapshot> {
     let entitlement = number(object.get("entitlement"));
     let remaining = number(object.get("remaining"));
     let percent = number(object.get("percent_remaining"))
-        .or_else(|| match (entitlement, remaining) {
+        .or(match (entitlement, remaining) {
             (Some(entitlement), Some(remaining)) if entitlement > 0.0 => {
                 Some((remaining / entitlement) * 100.0)
             }
