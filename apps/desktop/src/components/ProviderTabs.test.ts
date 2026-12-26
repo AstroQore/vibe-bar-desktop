@@ -93,6 +93,6 @@ describe("when a provider's own detail is shown", () => {
 
   it("is not fooled by a selection that no longer exists", () => {
     const companies = visibleCompanies(view("claude", "codex"), null);
-    expect(showsProviderDetail(companies, "SpaceXAI")).toBe(false);
+    expect(showsProviderDetail(companies, "SpaceXSI")).toBe(false);
   });
 });

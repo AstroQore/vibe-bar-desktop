@@ -16,7 +16,7 @@ export const CORE_PAGES: { id: string; label: string; tool: string; company: str
   { id: "openAI", label: "OpenAI", tool: "codex", company: "OpenAI" },
   { id: "claude", label: "Anthropic", tool: "claude", company: "Anthropic" },
   { id: "googleAI", label: "Google AI", tool: "gemini", company: "Google AI" },
-  { id: "grok", label: "SpaceXAI", tool: "grok", company: "SpaceXAI" },
+  { id: "grok", label: "SpaceXSI", tool: "grok", company: "SpaceXSI" },
 ];
 
 export type DescriptorKind =

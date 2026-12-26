@@ -17,7 +17,7 @@ describe("sidebar", () => {
       "System", "Cost Data", "Model Pricing", "MCP Server", "Remote Probes", "Privacy", "Mini Window", "Layout",
     ]);
     const core = entries.filter((e) => e.group === "core");
-    expect(core.map((e) => `${e.title}:${e.enabled}`)).toEqual(["OpenAI:true", "Anthropic:true", "Google AI:false", "SpaceXAI:false"]);
+    expect(core.map((e) => `${e.title}:${e.enabled}`)).toEqual(["OpenAI:true", "Anthropic:true", "Google AI:false", "SpaceXSI:false"]);
     const misc = entries.filter((e) => e.group === "misc");
     expect(misc.map((e) => e.title)).toEqual(["Browser Cookies", "Copilot", "kilo"]);
     expect(misc[2].enabled).toBe(false);

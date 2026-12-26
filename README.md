@@ -79,7 +79,7 @@ remote machines have pages of their own.
   </tr>
   <tr>
     <td width="50%"><img src="docs/screenshots/popover-google-light.png" alt="The Google AI page: Gemini Web and AntiGravity quotas"><br><sub><strong>Google AI</strong> — Gemini Web and AntiGravity</sub></td>
-    <td width="50%"><img src="docs/screenshots/popover-spacexai-light.png" alt="The SpaceXAI page: Grok, Cursor and Grok Bot quotas"><br><sub><strong>SpaceXAI</strong> — Grok, Cursor and Grok Bot</sub></td>
+    <td width="50%"><img src="docs/screenshots/popover-spacexai-light.png" alt="The SpaceXSI page: Grok, Cursor and Grok Bot quotas"><br><sub><strong>SpaceXSI</strong> — Grok, Cursor and Grok Bot</sub></td>
   </tr>
   <tr>
     <td width="50%"><img src="docs/screenshots/popover-misc-light.png" alt="The Misc providers page: coding and token plans, each with its quota and reset"><br><sub><strong>Misc providers</strong> — coding and token plans with their own dashboards</sub></td>
@@ -97,7 +97,7 @@ remote machines have pages of their own.
   </tr>
   <tr>
     <td width="50%"><img src="docs/screenshots/popover-google.png" alt="The Google AI page in the dark appearance"></td>
-    <td width="50%"><img src="docs/screenshots/popover-spacexai.png" alt="The SpaceXAI page in the dark appearance"></td>
+    <td width="50%"><img src="docs/screenshots/popover-spacexai.png" alt="The SpaceXSI page in the dark appearance"></td>
   </tr>
 </table>
 
@@ -358,7 +358,7 @@ Legend: ● full · ◐ partial · ○ not yet · — exempt
 | Live provider fetch | ● 25 | ◐ 13 | Codex, Claude, Cursor, Grok, AntiGravity, Alibaba, Copilot, Z.ai, MiniMax, Kilo, Kiro, OpenRouter, Warp. The rest is read from the shared cache and labelled as such |
 | Browser-cookie providers | ● | ○ | Gemini and the cookie-slot plans need a cookie reader; Windows blocks third-party cookie reads, so it will be an explicit import there |
 | Observation and forecast history | ● | ◐ | Desktop records observations and draws the reset-history strip; the quota history chart with its brush is not ported |
-| Service status sources | ● 5 | ● 4 | OpenAI, Anthropic, Google, Cursor; xAI's page is scraped and not ported |
+| Service status sources | ● 5 | ● 4 | OpenAI, Anthropic, Google, Cursor; SpaceXSI's page is scraped and not ported |
 | **Menu bar / tray** |
 | The menu bar item, and everything on it | ● | — | Windows and Linux have no customisable menu bar and their trays have no title, only an icon. So the whole surface — the title, the field editor with its style scopes, merged group windows, the arranged composer — is the native app's, and Desktop's tray is an icon with a menu. Desktop does not read or write a single menu-bar setting, which is what keeps the two clients from disagreeing about a strip only one of them has |
 | Control Center allow-list watchdog | ● | — | The allow-list is a macOS 26 list of menu bar apps, and the native app is the one in the menu bar |

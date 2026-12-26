@@ -347,7 +347,7 @@ impl SharedSettings {
             "web-grok",
             "cursor",
             // What the native `AccountStore` actually mints for Cursor: it
-            // kept its Misc-era id when it became a SpaceXAI card, because
+            // kept its Misc-era id when it became a SpaceXSI card, because
             // renaming would orphan every cache keyed on it.
             "misc-cursor",
         ]

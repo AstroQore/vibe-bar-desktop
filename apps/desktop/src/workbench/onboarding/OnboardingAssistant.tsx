@@ -22,7 +22,7 @@ const CORE: ReadonlyArray<{ tool: string; vendor: string; products: string }> = 
   { tool: "codex", vendor: "OpenAI", products: "Codex CLI · ChatGPT web" },
   { tool: "claude", vendor: "Anthropic", products: "Claude Code · claude.ai web" },
   { tool: "gemini", vendor: "Google", products: "Gemini web · AntiGravity" },
-  { tool: "grok", vendor: "xAI", products: "Grok CLI · grok.com · Cursor" },
+  { tool: "grok", vendor: "SpaceXSI", products: "Grok CLI · grok.com · Cursor" },
 ];
 
 function Glyph({ id, size = 12 }: { id: StepId; size?: number }) {

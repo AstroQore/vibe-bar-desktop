@@ -46,9 +46,9 @@ function Pause({ size = 12 }: { size?: number }) {
 
 /** Brand icon ids and chip tints per billing company; harnesses reuse their
  *  company's tint the way the native chips do. */
-const COMPANY_TOOL: Record<string, string> = { OpenAI: "codex", Anthropic: "claude", "Google AI": "gemini", SpaceXAI: "grok" };
+const COMPANY_TOOL: Record<string, string> = { OpenAI: "codex", Anthropic: "claude", "Google AI": "gemini", SpaceXSI: "grok" };
 const HARNESS_TOOL: Record<string, string> = { Codex: "codex", "Claude Code": "claude", "Gemini Web": "gemini", AntiGravity: "antigravity", Grok: "grok", Cursor: "cursor" };
-const COMPANY_TINT: Record<string, string> = { OpenAI: "#5F8F7A", Anthropic: "#D97757", "Google AI": "#4285F4", SpaceXAI: "#6E6E73" };
+const COMPANY_TINT: Record<string, string> = { OpenAI: "#5F8F7A", Anthropic: "#D97757", "Google AI": "#4285F4", SpaceXSI: "#6E6E73" };
 
 function tint(company: string): string {
   return COMPANY_TINT[company] ?? "var(--wb-accent)";

@@ -68,7 +68,7 @@ describe("the overview's two-column placement", () => {
 
   it("reproduces the native Overview's arrangement for the screenshot's cards", () => {
     // Measured from the native docs/screenshots/popover-overview.png at the
-    // regular density: Cost | Status row, then OpenAI+Anthropic+SpaceXAI on
+    // regular density: Cost | Status row, then OpenAI+Anthropic+SpaceXSI on
     // the left against Google AI on the right, Usage Mix under Google AI.
     const p = plan([
       item("cost", 178, "summary"),

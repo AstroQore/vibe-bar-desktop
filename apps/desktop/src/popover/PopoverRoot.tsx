@@ -18,7 +18,7 @@ import { overviewDensity, popoverDensity, type Density } from "./theme";
 export type PageId = "overview" | "openAI" | "claude" | "googleAI" | "grok" | "misc" | "machines";
 
 const PAGE_TITLE: Record<PageId, string> = {
-  overview: "Overview", openAI: "OpenAI", claude: "Anthropic", googleAI: "Google AI", grok: "SpaceXAI", misc: "Misc Providers", machines: "Machines",
+  overview: "Overview", openAI: "OpenAI", claude: "Anthropic", googleAI: "Google AI", grok: "SpaceXSI", misc: "Misc Providers", machines: "Machines",
 };
 const PAGE_LABEL: Record<PageId, string> = { ...PAGE_TITLE, misc: "Misc" };
 const PAGE_SUBTITLE: Partial<Record<PageId, string>> = {
