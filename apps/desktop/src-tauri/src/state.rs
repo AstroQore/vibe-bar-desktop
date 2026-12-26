@@ -297,6 +297,14 @@ impl<T> Pending<T> {
     }
 }
 
+/// See `AppState::page`.
+#[derive(Default)]
+struct PageState {
+    ready: bool,
+    show_pending: bool,
+    generation: u32,
+}
+
 #[cfg(test)]
 mod pending_tests {
     use super::Pending;
@@ -354,12 +362,4 @@ mod pending_tests {
         pending.restore(old, value);
         assert_eq!(pending.take(new), Some("0.4.0"));
     }
-}
-
-/// See `AppState::page`.
-#[derive(Default)]
-struct PageState {
-    ready: bool,
-    show_pending: bool,
-    generation: u32,
 }

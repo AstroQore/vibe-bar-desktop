@@ -88,7 +88,7 @@ describe("a company's SubProvider sections", () => {
         ...FIXTURE_VIEW.accounts.filter((a) => a.tool === "grok"),
       ],
     } as typeof FIXTURE_VIEW;
-    const sections = companySections(view, FIXTURE_SETTINGS, "SpaceXAI");
+    const sections = companySections(view, FIXTURE_SETTINGS, "SpaceXSI");
     const names = sections.map((s) => s.subProvider);
     expect(names).toContain("Grok Bot");
     expect(names).toContain("Cursor");

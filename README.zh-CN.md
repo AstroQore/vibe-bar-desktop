@@ -70,7 +70,7 @@ Misc providers——各自有 dashboard 的 coding 和 token 套餐——和远�
   </tr>
   <tr>
     <td width="50%"><img src="docs/screenshots/popover-google-light.png" alt="Google AI 页：Gemini Web 和 AntiGravity 配额"><br><sub><strong>Google AI</strong> —— Gemini Web 和 AntiGravity</sub></td>
-    <td width="50%"><img src="docs/screenshots/popover-spacexai-light.png" alt="SpaceXAI 页：Grok、Cursor 和 Grok Bot 配额"><br><sub><strong>SpaceXAI</strong> —— Grok、Cursor 和 Grok Bot</sub></td>
+    <td width="50%"><img src="docs/screenshots/popover-spacexai-light.png" alt="SpaceXSI 页：Grok、Cursor 和 Grok Bot 配额"><br><sub><strong>SpaceXSI</strong> —— Grok、Cursor 和 Grok Bot</sub></td>
   </tr>
   <tr>
     <td width="50%"><img src="docs/screenshots/popover-misc-light.png" alt="Misc providers 页：coding 和 token 套餐，各带配额和重置"><br><sub><strong>Misc providers</strong> —— 各自有 dashboard 的 coding 和 token 套餐</sub></td>
@@ -88,7 +88,7 @@ Misc providers——各自有 dashboard 的 coding 和 token 套餐——和远�
   </tr>
   <tr>
     <td width="50%"><img src="docs/screenshots/popover-google.png" alt="深色外观下的 Google AI 页"></td>
-    <td width="50%"><img src="docs/screenshots/popover-spacexai.png" alt="深色外观下的 SpaceXAI 页"></td>
+    <td width="50%"><img src="docs/screenshots/popover-spacexai.png" alt="深色外观下的 SpaceXSI 页"></td>
   </tr>
 </table>
 
@@ -304,7 +304,7 @@ patch 版本可以自由分叉——每个客户端按自己的节奏修自己�
 | 实时抓取的 provider | ● 25 | ◐ 10 | Codex、Claude、Alibaba、Copilot、Z.ai、MiniMax、Kilo、Kiro、OpenRouter、Warp。其余读自共享缓存并如此标注 |
 | 浏览器 cookie 类 provider | ● | ○ | Gemini、Grok、Cursor 和 cookie 槽位类套餐需要 cookie 读取器；Windows 禁止读第三方 cookie，那里会是显式导入 |
 | 观测与预测历史 | ● | ◐ | Desktop 记录观测并画出重置历史条；带刷选的配额历史图尚未移植 |
-| 服务状态来源 | ● 5 | ● 4 | OpenAI、Anthropic、Google、Cursor；xAI 的页面靠抓取，尚未移植 |
+| 服务状态来源 | ● 5 | ● 4 | OpenAI、Anthropic、Google、Cursor；SpaceXSI 的页面靠抓取，尚未移植 |
 | **菜单栏 / 托盘** |
 | 富文本和两行标题 | ● | —— | Windows 和 Linux 的托盘根本没有标题，只有图标；macOS 托盘显示一行 |
 | 带样式作用域的字段编辑器 | ● | ○ | 字段和标签读自共享设置，在 Menu bar 页编辑，没有样式作用域 |

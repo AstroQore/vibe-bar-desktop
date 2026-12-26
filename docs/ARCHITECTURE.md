@@ -168,7 +168,7 @@ shell in a second window, `popover`, that the tray's left click toggles.
 | Density profiles, widths, heights | `src/popover/theme.ts` | `Theme.Density`, `overviewDensity` — copied number for number, tested |
 | Placement | `src/popover/masonry.ts` | `OverviewMasonryPlanner` — summary row, four-quota exhaustive order, cost exhaustive columns, auxiliary shortest-first; `reflow` keeps columns when a card grows |
 | Wording | `src/popover/format.ts` | `ResetCountdownFormatter`, `QuotaFreshnessLabel`, `QuotaForecastRow`, `UsagePace`, `ProviderPlanDisplay` |
-| Cards | `src/popover/cards.tsx` | `OverviewCostSummaryCard`, `OverviewStatusSummaryCard`, `ProviderQuotaCard` (+ the Google AI and SpaceXAI combined cards), `ProviderBucketRow`, `ForecastQuotaBar`, `PaceMarkerCapsule`, `UpcomingResetsCard` with `ResetLaneView`, `OverviewUsageMixCard` |
+| Cards | `src/popover/cards.tsx` | `OverviewCostSummaryCard`, `OverviewStatusSummaryCard`, `ProviderQuotaCard` (+ the Google AI and SpaceXSI combined cards), `ProviderBucketRow`, `ForecastQuotaBar`, `PaceMarkerCapsule`, `UpcomingResetsCard` with `ResetLaneView`, `OverviewUsageMixCard` |
 | Shell | `src/popover/PopoverRoot.tsx` | `PopoverRoot`, `HeaderView`, `OverviewPageSwitch` |
 | Window | `src-tauri/src/popover.rs` | `NSPopover` — decorationless, always on top, placed under the tray icon, hidden on blur, sized to its content, drawn on `NSVisualEffectMaterial.Popover` |
 

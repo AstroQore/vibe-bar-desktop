@@ -61,10 +61,10 @@ export const HARNESS_COMPANY: Record<string, string> = {
   "Gemini CLI": "Google AI",
   "Gemini Web": "Google AI",
   AntiGravity: "Google AI",
-  "Grok Build": "SpaceXAI",
-  Grok: "SpaceXAI",
-  Cursor: "SpaceXAI",
-  "Grok Bot": "SpaceXAI",
+  "Grok Build": "SpaceXSI",
+  Grok: "SpaceXSI",
+  Cursor: "SpaceXSI",
+  "Grok Bot": "SpaceXSI",
 };
 
 /** Raw provider ids the core understands, per company. */
@@ -72,10 +72,10 @@ export const COMPANY_PROVIDERS: Record<string, string[]> = {
   OpenAI: ["codex"],
   Anthropic: ["claude", "claudeCowork"],
   "Google AI": ["gemini"],
-  SpaceXAI: ["grok", "cursor"],
+  SpaceXSI: ["grok", "cursor"],
 };
 
-export const COMPANY_ORDER = ["OpenAI", "Anthropic", "Google AI", "SpaceXAI"] as const;
+export const COMPANY_ORDER = ["OpenAI", "Anthropic", "Google AI", "SpaceXSI"] as const;
 
 export function companyOf(harness: string): string {
   return HARNESS_COMPANY[harness] ?? "Other";

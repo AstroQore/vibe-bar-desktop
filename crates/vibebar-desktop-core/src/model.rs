@@ -153,8 +153,8 @@ impl ToolType {
             ToolType::Claude => ("Anthropic", "Claude", "Claude Code"),
             ToolType::Gemini => ("Google AI", "Gemini Web", "Gemini Web"),
             ToolType::Antigravity => ("Google AI", "AntiGravity", "AntiGravity"),
-            ToolType::Grok => ("SpaceXAI", "Grok", "Grok"),
-            ToolType::Cursor => ("SpaceXAI", "Cursor", "Cursor"),
+            ToolType::Grok => ("SpaceXSI", "Grok", "Grok"),
+            ToolType::Cursor => ("SpaceXSI", "Cursor", "Cursor"),
             ToolType::Copilot => ("GitHub", "Copilot", "GitHub Copilot"),
             ToolType::Alibaba => ("Alibaba", "Bailian", "Coding Plan"),
             ToolType::AlibabaTokenPlan => ("Alibaba", "Bailian", "Token Plan"),
@@ -374,9 +374,9 @@ mod tests {
         }
         assert_eq!(ToolType::Codex.hierarchy().vendor, "OpenAI");
         assert_eq!(ToolType::Claude.hierarchy().product, "Claude");
-        // Google AI and SpaceXAI each own two SubProviders.
+        // Google AI and SpaceXSI each own two SubProviders.
         assert_eq!(ToolType::Antigravity.hierarchy().vendor, "Google AI");
-        assert_eq!(ToolType::Cursor.hierarchy().vendor, "SpaceXAI");
+        assert_eq!(ToolType::Cursor.hierarchy().vendor, "SpaceXSI");
     }
 
     #[test]

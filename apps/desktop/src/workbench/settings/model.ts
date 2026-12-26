@@ -53,7 +53,7 @@ export const CORE_PROVIDERS: ReadonlyArray<{ id: SectionId; title: string; tool:
   { id: "openAI", title: "OpenAI", tool: "codex" },
   { id: "anthropic", title: "Anthropic", tool: "claude" },
   { id: "googleAI", title: "Google AI", tool: "gemini" },
-  { id: "xAI", title: "SpaceXAI", tool: "grok" },
+  { id: "xAI", title: "SpaceXSI", tool: "grok" },
 ];
 
 export function sections(settings: PresentationSettings | null): SectionEntry[] {
